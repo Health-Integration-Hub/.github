@@ -21,6 +21,10 @@ record (primary use). Everything here runs on synthetic data and fictional organ
   <img src="img/ehds-layers.png" alt="The five layers: data access and governance, metadata catalogue, clinical data, research data, terminologies" width="820">
 </p>
 
+<p align="center">
+  <a href="https://klarbefund.mabu.red/slides.html"><img src="img/klarbefund-cover.png" alt="Klarbefund: my local health graph, not the cloud's" width="620"></a>
+</p>
+
 ## Standards
 
 [Dataspace Protocol 2025-1](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/) ·
