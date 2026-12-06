@@ -12,10 +12,23 @@ record (primary use). Everything here runs on synthetic data and fictional organ
 
 ## Projects
 
-| | Project | What it is |
-| --- | --- | --- |
-| <img src="img/logo.png" width="48" alt=""> | **[EHDS Integration Hub](https://github.com/ma3u/MinimumViableHealthDataspacev2)** | A health dataspace on [Eclipse Dataspace Components](https://github.com/eclipse-edc): the Dataspace Protocol 2025-1, the Decentralized Claims Protocol 1.0, HL7 FHIR R4, OMOP CDM 5.4 and HealthDCAT-AP in one Neo4j knowledge graph, with data permits, a secure processing environment on confidential containers and k-anonymous results. [Docs](https://ma3u.github.io/MinimumViableHealthDataspacev2/docs) · [Live demo](https://ehds.mabu.red) |
-| <img src="img/klarbefund-icon.png" width="48" alt=""> | **[Klarbefund](https://github.com/ma3u/relate-hackathon-team)** | Patient-held health data: paper lab reports and Apple Watch values, coded with LOINC, in one encrypted graph on the person's own iPhone and Mac. No cloud; an assistant reads it read-only over MCP. [Website](https://klarbefund.mabu.red/) · [Slides](https://klarbefund.mabu.red/slides.html) |
+<img src="img/logo.png" width="120" height="120" align="left" alt="EHDS Integration Hub logo">
+
+### [EHDS Integration Hub](https://github.com/ma3u/MinimumViableHealthDataspacev2)
+
+A health dataspace on [Eclipse Dataspace Components](https://github.com/eclipse-edc): the Dataspace Protocol 2025-1, the Decentralized Claims Protocol 1.0, HL7 FHIR R4, OMOP CDM 5.4 and HealthDCAT-AP in one Neo4j knowledge graph, with data permits, a secure processing environment on confidential containers and k-anonymous results.
+[Docs](https://ma3u.github.io/MinimumViableHealthDataspacev2/docs) · [Live demo](https://ehds.mabu.red)
+
+<br clear="left">
+
+<img src="img/klarbefund-icon.png" width="120" height="120" align="left" alt="Klarbefund app icon">
+
+### [Klarbefund](https://github.com/ma3u/relate-hackathon-team)
+
+Patient-held health data: paper lab reports and Apple Watch values, coded with LOINC, in one encrypted graph on the person's own iPhone and Mac. No cloud; an assistant reads it read-only over MCP.
+[Website](https://klarbefund.mabu.red/) · [Slides](https://klarbefund.mabu.red/slides.html)
+
+<br clear="left">
 
 <p align="center">
   <a href="https://klarbefund.mabu.red/slides.html"><img src="img/klarbefund-cover.png" alt="Klarbefund: my local health graph, not the cloud's" width="620"></a>
