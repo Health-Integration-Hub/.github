@@ -9,6 +9,41 @@ Open-source reference implementations that show the latest health data standards
 health data infrastructure, anywhere: hospitals and vendors, research networks, health data
 access bodies, patients' apps. Everything runs on synthetic data and fictional organisations.
 
+## Two sides of health data
+
+<table>
+<tr>
+<th width="50%">Primary use: my data, for me and my doctor</th>
+<th width="50%">Secondary use: data for research and better care, under rules</th>
+</tr>
+<tr>
+<td valign="top">
+
+- **My own record, row by row**: every lab value and device reading, with the report, page
+  and line it came from, coded with LOINC.
+- **Ready for my doctor**: an anamnesis questionnaire and a doctor letter, prepared before
+  the visit.
+- **AI on my terms**: an assistant reads my graph read-only over MCP, on my own device,
+  not in a cloud.
+- **On my devices**: iPhone, Android and Mac (Windows planned), encrypted and local;
+  sign-in with the EU Digital Identity Wallet.
+
+</td>
+<td valign="top">
+
+- **Data donation**: a person chooses which research programmes may use their data, and
+  can opt out.
+- **Researchers**: find datasets in a HealthDCAT-AP catalogue, apply for a data permit,
+  analyse in an attested secure processing environment, and get only k-anonymous results.
+- **Hospitals and data holders**: offer and exchange data over the Dataspace Protocol,
+  with usage policies attached.
+- **Health data access bodies**: review applications, issue permits, keep the public
+  register and activity reports.
+
+</td>
+</tr>
+</table>
+
 ## What we cover
 
 | Area | Standards | Status |
