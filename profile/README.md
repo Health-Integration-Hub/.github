@@ -20,6 +20,8 @@ access bodies, patients' apps. Everything runs on synthetic data and fictional o
 | **Research** | [OMOP CDM 5.4](https://ohdsi.github.io/CommonDataModel/), cohorts with k-anonymous results | in use |
 | **Terminologies** | SNOMED CT, LOINC, ICD-10 | in use |
 | | ICD-11 | planned |
+| **Analytics** | [Apache Iceberg](https://iceberg.apache.org/) tables for OMOP and FHIR views, the Iceberg REST catalog with [Apache Polaris](https://polaris.apache.org/), [SQL on FHIR v2](https://build.fhir.org/ig/FHIR/sql-on-fhir-v2) to Parquet | planned |
+| | Unity Catalog and lakehouse platforms as test targets: the same synthetic cohort, the same answers | planned |
 | **Dataspaces** | [Dataspace Protocol 2025-1](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/), [Decentralized Claims Protocol 1.0](https://projects.eclipse.org/projects/technology.dataspace-dcp), [ODRL 2.2](https://www.w3.org/TR/odrl-model/), on [Eclipse Dataspace Components](https://github.com/eclipse-edc) | in use |
 | **Regulation** | European Health Data Space, [Regulation (EU) 2025/327](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng): primary and secondary use | in use |
 
