@@ -18,10 +18,6 @@ record (primary use). Everything here runs on synthetic data and fictional organ
 | <img src="img/klarbefund-icon.png" width="48" alt=""> | **[Klarbefund](https://github.com/ma3u/relate-hackathon-team)** | Patient-held health data: paper lab reports and Apple Watch values, coded with LOINC, in one encrypted graph on the person's own iPhone and Mac. No cloud; an assistant reads it read-only over MCP. [Website](https://klarbefund.mabu.red/) · [Slides](https://klarbefund.mabu.red/slides.html) |
 
 <p align="center">
-  <img src="img/ehds-layers.png" alt="The five layers: data access and governance, metadata catalogue, clinical data, research data, terminologies" width="820">
-</p>
-
-<p align="center">
   <a href="https://klarbefund.mabu.red/slides.html"><img src="img/klarbefund-cover.png" alt="Klarbefund: my local health graph, not the cloud's" width="620"></a>
 </p>
 
