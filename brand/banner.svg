@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1E33"/><stop offset="1" stop-color="#0E3A4A"/></linearGradient>
-<linearGradient id="bar" x1="0" x2="1"><stop offset="0.00" stop-color="#3A8FD0"/><stop offset="0.20" stop-color="#1FB89A"/><stop offset="0.40" stop-color="#E0822F"/><stop offset="0.60" stop-color="#A766C9"/><stop offset="0.80" stop-color="#2FB5C8"/><stop offset="1.00" stop-color="#3DB565"/></linearGradient></defs>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0.00" stop-color="#3A8FD0"/><stop offset="0.14" stop-color="#1FB89A"/><stop offset="0.29" stop-color="#E0822F"/><stop offset="0.43" stop-color="#A766C9"/><stop offset="0.57" stop-color="#2FB5C8"/><stop offset="0.71" stop-color="#3DB565"/><stop offset="0.86" stop-color="#E3606B"/><stop offset="1.00" stop-color="#D9A82B"/></linearGradient></defs>
 <rect width="1280" height="640" fill="url(#bg)"/>
 <rect width="1280" height="6" fill="url(#bar)"/>
-<g transform="translate(120,110) scale(0.3125)">
+<g transform="translate(150,58) scale(0.2734)">
 <defs><linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1E33"/><stop offset="1" stop-color="#0E3A4A"/></linearGradient></defs>
 <rect width="512" height="512" rx="96" fill="url(#lbg)" stroke="#ffffff" stroke-opacity="0.15" stroke-width="6"/>
 <line x1="256.0" y1="98.0" x2="392.8" y2="177.0" stroke="#ffffff" stroke-opacity="0.18" stroke-width="6"/>
@@ -28,36 +28,40 @@
 <rect x="244" y="216" width="24" height="80" rx="6" fill="#148F77"/>
 <rect x="216" y="244" width="80" height="24" rx="6" fill="#148F77"/>
 </g>
-<text x="300" y="190" fill="#ffffff" font-size="72" font-weight="700">Health Integration Hub</text>
-<text x="302" y="240" fill="#B8C7D6" font-size="28">The latest health data standards in action, and testable together</text>
-<rect x="53.0" y="320" width="184" height="190" rx="14" fill="#3A8FD0" fill-opacity="0.14" stroke="#3A8FD0" stroke-width="2.5"/>
-<text x="145.0" y="360" text-anchor="middle" fill="#3A8FD0" font-size="16" font-weight="700" letter-spacing="2">EXCHANGE</text>
-<text x="145.0" y="409" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">HL7 FHIR R4 / R5</text>
-<text x="145.0" y="441" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">openEHR</text>
-<text x="145.0" y="473" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">EEHRxF</text>
-<rect x="251.0" y="320" width="184" height="190" rx="14" fill="#1FB89A" fill-opacity="0.14" stroke="#1FB89A" stroke-width="2.5"/>
-<text x="343.0" y="360" text-anchor="middle" fill="#1FB89A" font-size="16" font-weight="700" letter-spacing="2">CATALOGUE</text>
-<text x="343.0" y="425" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">HealthDCAT-AP</text>
-<text x="343.0" y="457" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">DCAT-AP 3</text>
-<rect x="449.0" y="320" width="184" height="190" rx="14" fill="#E0822F" fill-opacity="0.14" stroke="#E0822F" stroke-width="2.5"/>
-<text x="541.0" y="360" text-anchor="middle" fill="#E0822F" font-size="16" font-weight="700" letter-spacing="2">RESEARCH</text>
-<text x="541.0" y="425" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">OMOP CDM 5.4</text>
-<text x="541.0" y="457" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">Cohorts</text>
-<rect x="647.0" y="320" width="184" height="190" rx="14" fill="#A766C9" fill-opacity="0.14" stroke="#A766C9" stroke-width="2.5"/>
-<text x="739.0" y="360" text-anchor="middle" fill="#A766C9" font-size="16" font-weight="700" letter-spacing="2">TERMINOLOGY</text>
-<text x="739.0" y="409" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">SNOMED CT</text>
-<text x="739.0" y="441" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">LOINC</text>
-<text x="739.0" y="473" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">ICD-10 · ICD-11</text>
-<rect x="845.0" y="320" width="184" height="190" rx="14" fill="#2FB5C8" fill-opacity="0.14" stroke="#2FB5C8" stroke-width="2.5"/>
-<text x="937.0" y="360" text-anchor="middle" fill="#2FB5C8" font-size="16" font-weight="700" letter-spacing="2">ANALYTICS</text>
-<text x="937.0" y="409" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">Apache Iceberg</text>
-<text x="937.0" y="441" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">Apache Polaris</text>
-<text x="937.0" y="473" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">SQL on FHIR v2</text>
-<rect x="1043.0" y="320" width="184" height="190" rx="14" fill="#3DB565" fill-opacity="0.14" stroke="#3DB565" stroke-width="2.5"/>
-<text x="1135.0" y="360" text-anchor="middle" fill="#3DB565" font-size="16" font-weight="700" letter-spacing="2">DATASPACES</text>
-<text x="1135.0" y="409" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">DSP 2025-1</text>
-<text x="1135.0" y="441" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">DCP 1.0</text>
-<text x="1135.0" y="473" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">ODRL 2.2</text>
-<text x="640.0" y="565" text-anchor="middle" fill="#8FA3B8" font-size="20">Open source · synthetic data · integration tests for every standard · Apache-2.0</text>
-<text x="640.0" y="607" text-anchor="middle" fill="#5F7790" font-size="17" font-family="Menlo, monospace">github.com/Health-Integration-Hub</text>
+<text x="310" y="122" fill="#ffffff" font-size="64" font-weight="700">Health Integration Hub</text>
+<text x="312" y="168" fill="#B8C7D6" font-size="25">The latest health data standards in action, and testable together</text>
+<rect x="72.0" y="225" width="272" height="128" rx="14" fill="#3A8FD0" fill-opacity="0.14" stroke="#3A8FD0" stroke-width="2.5"/>
+<text x="208.0" y="259" text-anchor="middle" fill="#3A8FD0" font-size="15" font-weight="700" letter-spacing="2">EXCHANGE</text>
+<text x="208.0" y="297" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">HL7 FHIR R4 / R5</text>
+<text x="208.0" y="327" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">openEHR · EEHRxF</text>
+<rect x="360.0" y="225" width="272" height="128" rx="14" fill="#1FB89A" fill-opacity="0.14" stroke="#1FB89A" stroke-width="2.5"/>
+<text x="496.0" y="259" text-anchor="middle" fill="#1FB89A" font-size="15" font-weight="700" letter-spacing="2">CATALOGUE</text>
+<text x="496.0" y="297" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">HealthDCAT-AP</text>
+<text x="496.0" y="327" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">DCAT-AP 3</text>
+<rect x="648.0" y="225" width="272" height="128" rx="14" fill="#E0822F" fill-opacity="0.14" stroke="#E0822F" stroke-width="2.5"/>
+<text x="784.0" y="259" text-anchor="middle" fill="#E0822F" font-size="15" font-weight="700" letter-spacing="2">RESEARCH</text>
+<text x="784.0" y="297" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">OMOP CDM 5.4</text>
+<text x="784.0" y="327" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">Cohorts</text>
+<rect x="936.0" y="225" width="272" height="128" rx="14" fill="#A766C9" fill-opacity="0.14" stroke="#A766C9" stroke-width="2.5"/>
+<text x="1072.0" y="259" text-anchor="middle" fill="#A766C9" font-size="15" font-weight="700" letter-spacing="2">TERMINOLOGY</text>
+<text x="1072.0" y="297" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">SNOMED CT · LOINC</text>
+<text x="1072.0" y="327" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">ICD-10 · ICD-11</text>
+<rect x="72.0" y="371" width="272" height="128" rx="14" fill="#2FB5C8" fill-opacity="0.14" stroke="#2FB5C8" stroke-width="2.5"/>
+<text x="208.0" y="405" text-anchor="middle" fill="#2FB5C8" font-size="15" font-weight="700" letter-spacing="2">ANALYTICS</text>
+<text x="208.0" y="443" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">Apache Iceberg · Polaris</text>
+<text x="208.0" y="473" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">SQL on FHIR v2</text>
+<rect x="360.0" y="371" width="272" height="128" rx="14" fill="#3DB565" fill-opacity="0.14" stroke="#3DB565" stroke-width="2.5"/>
+<text x="496.0" y="405" text-anchor="middle" fill="#3DB565" font-size="15" font-weight="700" letter-spacing="2">DATASPACES</text>
+<text x="496.0" y="443" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">DSP 2025-1 · DCP 1.0</text>
+<text x="496.0" y="473" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">ODRL 2.2</text>
+<rect x="648.0" y="371" width="272" height="128" rx="14" fill="#E3606B" fill-opacity="0.14" stroke="#E3606B" stroke-width="2.5"/>
+<text x="784.0" y="405" text-anchor="middle" fill="#E3606B" font-size="15" font-weight="700" letter-spacing="2">SECURE PROCESSING</text>
+<text x="784.0" y="443" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">Confidential containers</text>
+<text x="784.0" y="473" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">Attested SPE · k-anonymity</text>
+<rect x="936.0" y="371" width="272" height="128" rx="14" fill="#D9A82B" fill-opacity="0.14" stroke="#D9A82B" stroke-width="2.5"/>
+<text x="1072.0" y="405" text-anchor="middle" fill="#D9A82B" font-size="15" font-weight="700" letter-spacing="2">MOBILE &amp; IDENTITY</text>
+<text x="1072.0" y="443" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">iOS · Android · Mac</text>
+<text x="1072.0" y="473" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">EUDI Wallet · App Attest</text>
+<text x="640.0" y="568" text-anchor="middle" fill="#8FA3B8" font-size="20">Open source · synthetic data · integration tests for every standard · Apache-2.0</text>
+<text x="640.0" y="608" text-anchor="middle" fill="#5F7790" font-size="17" font-family="Menlo, monospace">github.com/Health-Integration-Hub</text>
 </svg>
