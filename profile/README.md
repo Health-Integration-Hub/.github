@@ -1,14 +1,27 @@
 <p align="center">
-  <img src="img/ehds-integration-hub.png" alt="EHDS Integration Hub: five layers of the European Health Data Space in one knowledge graph" width="820">
+  <img src="img/health-integration-hub.png" alt="Health Integration Hub: the latest health data standards in action, and testable together" width="820">
 </p>
 
-# EHDS Integration Hub
+# Health Integration Hub
 
-Open-source reference implementations for the
-[European Health Data Space](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng)
-(Regulation (EU) 2025/327): how health data is shared between data holders, health data
-access bodies and researchers (secondary use), and how a patient holds and shares their own
-record (primary use). Everything here runs on synthetic data and fictional organisations.
+Open-source reference implementations that show the latest health data standards working
+**together**, and integration tests that prove it. For anyone who builds, buys or regulates
+health data infrastructure, anywhere: hospitals and vendors, research networks, health data
+access bodies, patients' apps. Everything runs on synthetic data and fictional organisations.
+
+## What we cover
+
+| Area | Standards | Status |
+| --- | --- | --- |
+| **Exchange** | [HL7 FHIR R4](https://hl7.org/fhir/R4/), the [EEHRxF](https://hl7.eu/fhir/) profiles | in use |
+| | [openEHR](https://www.openehr.org/), reached through the same dataspace connectors | planned |
+| | HL7 FHIR R5 | planned |
+| **Catalogue** | [HealthDCAT-AP](https://healthdataeu.pages.code.europa.eu/healthdcat-ap/), DCAT-AP 3 | in use |
+| **Research** | [OMOP CDM 5.4](https://ohdsi.github.io/CommonDataModel/), cohorts with k-anonymous results | in use |
+| **Terminologies** | SNOMED CT, LOINC, ICD-10 | in use |
+| | ICD-11 | planned |
+| **Dataspaces** | [Dataspace Protocol 2025-1](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/), [Decentralized Claims Protocol 1.0](https://projects.eclipse.org/projects/technology.dataspace-dcp), [ODRL 2.2](https://www.w3.org/TR/odrl-model/), on [Eclipse Dataspace Components](https://github.com/eclipse-edc) | in use |
+| **Regulation** | European Health Data Space, [Regulation (EU) 2025/327](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng): primary and secondary use | in use |
 
 ## Projects
 
@@ -16,7 +29,10 @@ record (primary use). Everything here runs on synthetic data and fictional organ
 
 ### [EHDS Integration Hub](https://github.com/ma3u/MinimumViableHealthDataspacev2)
 
-A health dataspace on [Eclipse Dataspace Components](https://github.com/eclipse-edc): the Dataspace Protocol 2025-1, the Decentralized Claims Protocol 1.0, HL7 FHIR R4, OMOP CDM 5.4 and HealthDCAT-AP in one Neo4j knowledge graph, with data permits, a secure processing environment on confidential containers and k-anonymous results.
+The secondary-use side: data holders, health data access bodies and researchers on Eclipse
+Dataspace Components, with FHIR, OMOP, HealthDCAT-AP and the terminologies in one Neo4j
+knowledge graph, data permits, a secure processing environment on confidential containers,
+and conformance runs against the Eclipse Dataspace TCK.
 [Docs](https://ma3u.github.io/MinimumViableHealthDataspacev2/docs) · [Live demo](https://ehds.mabu.red)
 
 <br clear="left">
@@ -25,8 +41,9 @@ A health dataspace on [Eclipse Dataspace Components](https://github.com/eclipse-
 
 ### [Klarbefund](https://github.com/ma3u/relate-hackathon-team)
 
-Patient-held health data: paper lab reports and Apple Watch values, coded with LOINC, in one encrypted graph on the person's own iPhone and Mac. No cloud; an assistant reads it read-only over MCP.
-[Website](https://klarbefund.mabu.red/) · [Slides](https://klarbefund.mabu.red/slides.html)
+The primary-use side: paper lab reports and Apple Watch values, coded with LOINC, in one
+encrypted graph on the person's own iPhone and Mac. No cloud; an assistant reads it read-only
+over MCP. [Website](https://klarbefund.mabu.red/) · [Slides](https://klarbefund.mabu.red/slides.html)
 
 <br clear="left">
 
@@ -34,21 +51,19 @@ Patient-held health data: paper lab reports and Apple Watch values, coded with L
   <a href="https://klarbefund.mabu.red/slides.html"><img src="img/klarbefund-cover.png" alt="Klarbefund: my local health graph, not the cloud's" width="620"></a>
 </p>
 
-## Standards
+## Integration tests
 
-[Dataspace Protocol 2025-1](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/) ·
-[Decentralized Claims Protocol 1.0](https://projects.eclipse.org/projects/technology.dataspace-dcp) ·
-[HL7 FHIR R4](https://hl7.org/fhir/R4/) and the [EEHRxF](https://hl7.eu/fhir/) profiles ·
-[OMOP CDM 5.4](https://ohdsi.github.io/CommonDataModel/) ·
-[HealthDCAT-AP](https://healthdataeu.pages.code.europa.eu/healthdcat-ap/) ·
-[ODRL 2.2](https://www.w3.org/TR/odrl-model/) ·
-[LOINC](https://loinc.org/), SNOMED CT, ICD-10
+Every standard comes with tests that run against the real thing: protocol conformance
+(Dataspace TCK, DCP TCK), FHIR and OMOP checks, catalogue validation, end-to-end journeys
+per role, and an API collection a partner can run against their own stack.
+Bring your system and test it against ours.
 
 ## Get involved
 
-- Questions and ideas: the Discussions of each repository.
+- Questions, ideas and "can it do X": [Discussions](https://github.com/orgs/Health-Integration-Hub/discussions).
+- What is planned: the [Roadmap](https://github.com/orgs/Health-Integration-Hub/projects/1).
 - Bugs: the issue templates of each repository.
-- Security: report privately, see [SECURITY.md](https://github.com/EHDS-Integration-Hub/.github/blob/main/SECURITY.md).
-- Contributing: [CONTRIBUTING.md](https://github.com/EHDS-Integration-Hub/.github/blob/main/CONTRIBUTING.md).
+- Security: report privately, see [SECURITY.md](https://github.com/Health-Integration-Hub/.github/blob/main/SECURITY.md).
+- Contributing: [CONTRIBUTING.md](https://github.com/Health-Integration-Hub/.github/blob/main/CONTRIBUTING.md).
 
 All projects are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
